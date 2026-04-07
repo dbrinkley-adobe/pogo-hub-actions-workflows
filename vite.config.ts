@@ -1,17 +1,25 @@
+import { readFileSync } from "node:fs";
+import { homedir } from "node:os";
+import { join } from "node:path";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import macros from "unplugin-parcel-macros";
-import mkcert from "vite-plugin-mkcert";
 import checker from "vite-plugin-checker";
+
+const certDir = join(homedir(), ".vite-plugin-mkcert");
 
 // https://vitejs.dev/config/
 export default defineConfig(({ command, isPreview }) => {
   return {
-    server: { https: {} },
+    server: {
+      https: {
+        key: readFileSync(join(certDir, "dev.pem")),
+        cert: readFileSync(join(certDir, "cert.pem")),
+      },
+    },
     plugins: [
       macros.vite(), // Must be first for S2 style macros
       react(),
-      mkcert(),
       command === "serve" && !isPreview && checker({ typescript: true, enableBuild: false }),
     ],
     build: {

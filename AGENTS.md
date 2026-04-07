@@ -26,8 +26,12 @@ After setup completes:
 
 ## Project Configuration
 
-**Framework:** React (default - will be updated after setup)
-**Status:** ⚠️ Setup required - run the interview to configure
+**Project Type:** Project
+**Framework:** React
+**Routing:** None (add react-router-dom or @tanstack/react-router as needed)
+**State Management:** React state only (add zustand, redux, or jotai as needed)
+**Adobe Services:** @adtech/protopack-services-all ready to use (Firefly, Photoshop, Lightroom, Adobe3P/LLM, etc.)
+**Status:** ✅ Ready to use (quick start with recommended defaults)
 
 ---
 
