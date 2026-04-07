@@ -1,0 +1,98 @@
+.workflow-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--spectrum-gray-100);
+  border-top: 1px solid var(--spectrum-gray-300);
+  border-radius: 16px 16px 0 0;
+  transform: translateY(calc(100% - 40px));
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 10;
+  max-height: 60vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.workflow-overlay--open {
+  transform: translateY(0);
+}
+
+.workflow-overlay-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--spectrum-gray-600);
+  flex-shrink: 0;
+}
+
+.workflow-overlay-toggle:hover {
+  color: var(--spectrum-gray-900);
+}
+
+.workflow-overlay-chevron {
+  transition: transform 0.25s;
+}
+
+.workflow-overlay-chevron--open {
+  transform: rotate(180deg);
+}
+
+.workflow-overlay-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 0 48px 32px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.workflow-overlay-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.workflow-overlay-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--spectrum-gray-900);
+}
+
+.workflow-overlay-steps {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+}
+
+.workflow-overlay-steps::-webkit-scrollbar {
+  display: none;
+}
+
+.workflow-overlay-step-group {
+  display: flex;
+  align-items: flex-start;
+}
+
+.workflow-overlay-connector {
+  display: flex;
+  align-items: center;
+  height: 160px;
+  padding: 0 4px;
+  flex-shrink: 0;
+}
+
+.workflow-overlay-prompt {
+  max-width: 800px;
+  margin: 0 auto;
+  width: 100%;
+}

@@ -1,0 +1,26 @@
+.quick-action-detail {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.quick-action-detail-panels {
+  display: grid;
+  grid-template-columns: minmax(360px, 2fr) 3fr;
+  gap: 12px;
+  flex: 1;
+  padding: 12px;
+  min-height: 0;
+}
+
+.quick-action-detail-left {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.quick-action-detail-right {
+  min-height: 0;
+  overflow: hidden;
+}

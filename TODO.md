@@ -67,12 +67,12 @@ pnpm playwright:auth              # saves browser auth state
 
 | # | Task | Status |
 |---|------|--------|
-| 4.1 | Figma file access confirmed (can open in browser) | ⬜ Not done |
-| 4.2 | Collect Figma URLs for key screens (fileKey + nodeId) | ⬜ Not done |
-| 4.3 | Figma MCP server is enabled in Cursor | ⬜ Verify |
-| 4.4 | Test Figma MCP: pull design context for one node | ⬜ Not done |
-| 4.5 | Map Figma components to Spectrum S2 equivalents | ⬜ Not done |
-| 4.6 | Note any custom components that need building | ⬜ Not done |
+| 4.1 | Figma file access confirmed (can open in browser) | ✅ Done |
+| 4.2 | Collect Figma URLs for key screens (fileKey + nodeId) | ✅ Done (1430-54040, 1311-19841) |
+| 4.3 | Figma MCP server is enabled in Cursor | ✅ Done |
+| 4.4 | Test Figma MCP: pull design context for one node | ✅ Done |
+| 4.5 | Map Figma components to Spectrum S2 equivalents | ✅ Done |
+| 4.6 | Note any custom components that need building | ✅ Done |
 
 **Quick check:**
 - Open Figma file → right-click a frame → "Copy link" → paste URL here
@@ -86,8 +86,8 @@ pnpm playwright:auth              # saves browser auth state
 | # | Task | Status |
 |---|------|--------|
 | 5.1 | `@adtech/protopack-services-all` installed | ✅ Done |
-| 5.2 | Decide which services this project needs (Firefly, PS, LLM, etc.) | ⬜ Not done |
-| 5.3 | Confirm IMS token works with chosen service (test one call) | ⬜ Not done |
+| 5.2 | Decide which services this project needs (Firefly, PS, LLM, etc.) | ✅ Done (Firefly, Photoshop, Lightroom) |
+| 5.3 | Confirm IMS token works with chosen service (test one call) | ⬜ Verify (Firefly wired, needs live test) |
 
 **Quick check:**
 ```bash
@@ -116,9 +116,9 @@ pnpm playwright:auth              # saves browser auth state
 | 1. GitHub | 2 | 5 | 🟡 In progress |
 | 2. Local project | 7 | 7 | ✅ Complete |
 | 3. Auth (IMS) | 2 | 5 | 🟡 In progress |
-| 4. Figma | 0 | 6 | 🔴 Not started |
-| 5. Services | 1 | 3 | 🟡 In progress |
-| 6. Pre-flight | 0 | 4 | 🔴 Not started |
+| 4. Figma | 6 | 6 | ✅ Complete |
+| 5. Services | 2 | 3 | 🟢 Almost done |
+| 6. Pre-flight | 0 | 4 | 🟡 In progress |
 
 ---
 
